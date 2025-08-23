@@ -19,14 +19,14 @@ export default function Footer() {
   ];
 
   return (
-<motion.footer
-  id="footer"
-  initial={{ opacity: 0, y: 40 }}
-  whileInView={{ opacity: 1, y: 0 }}
-  transition={{ duration: 0.8, ease: "easeOut" }}
-  viewport={{ once: true }}
-  className="bg-black text-gray-400 mt-12"
->
+  <motion.footer
+    id="footer"
+    initial={{ opacity: 0, y: 40 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    transition={{ duration: 0.8, ease: "easeOut" }}
+    viewport={{ once: true }}
+    className="bg-black text-gray-400 mt-12"
+  >
   <div className="max-w-7xl mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
       <motion.div
         id="nosotros"
