@@ -147,12 +147,12 @@ export default function TiendaPage() {
 
       <AnimatePresence>
         {selectedProduct && (
-          <motion.div
-            className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-          >
+            <motion.div
+              className="fixed inset-0 bg-black/30 backdrop-blur-sm flex items-center justify-center z-50"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+            >
             <motion.div
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
@@ -176,7 +176,6 @@ export default function TiendaPage() {
                 />
               </div>
 
-              {/* Info */}
               <h2 className="text-2xl font-bold mb-2">
                 {selectedProduct.name}
               </h2>

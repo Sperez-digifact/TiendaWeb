@@ -85,15 +85,17 @@ export default function Navbar() {
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.5, duration: 0.6 }}
         >
+          <Link href="/login">
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-white text-black px-4 py-2 rounded-full shadow-md hover:bg-gray-200 transition-colors"
+            className="bg-white text-black px-6 py-2 rounded-full shadow-md hover:bg-gray-200 transition-colors"
           >
             <div className="flex items-center justify-center h-full gap-2">
               <span className="text-black font-medium">Login</span>
             </div>
           </motion.button>
+          </Link>
         </motion.div>
 
         <button
@@ -110,7 +112,7 @@ export default function Navbar() {
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
-          className="md:hidden mt-4 flex flex-col gap-4 bg-black text-white px-6 py-4 rounded-lg"
+          className="md:hidden mt-4 flex flex-col items-center gap-4 bg-black text-white px-6 py-4 rounded-lg"
         >
           {navLinks.map((link) =>
             link.scroll ? (
@@ -139,7 +141,7 @@ export default function Navbar() {
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-white text-black px-4 py-2 rounded-full shadow-md hover:bg-gray-200 transition-colors"
+            className="bg-white text-black px-6 py-2 rounded-full shadow-md hover:bg-gray-200 transition-colors"
           >
             <div className="flex items-center justify-center h-full gap-2">
               <span className="text-black font-medium">Login</span>
